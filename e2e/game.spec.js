@@ -32,7 +32,7 @@ test('deals a normal board: 81 covered tiles, 10 mines, v1 shell cache', async (
     await expect(page.locator('#flagCount')).toHaveText('0');
     await expect(page.locator('#time')).toHaveText('0:00');
     const sw = await page.evaluate(async () => (await fetch('sw.js')).text());
-    expect(sw).toContain("'minehunt-v2'");
+    expect(sw).toContain("'minehunt-v3'");
     expect(sw).toContain('apple-touch-icon.png');
 });
 
