@@ -1,0 +1,15 @@
+{
+  "description": "MineHunt - PalmOS-style minesweeper, clear the board fast",
+  "devDependencies": {
+    "@playwright/test": "^1.63.0"
+  },
+  "license": "MIT",
+  "name": "minehunt-web",
+  "private": true,
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "test": "node --test",
+    "test:e2e": "playwright test"
+  },
+  "version": "1.0.0"
+}
