@@ -136,7 +136,7 @@ body {
     align-items: center;
     justify-content: center;
     font-weight: 900;
-    font-size: clamp(0.75rem, 4.2vw, 1.25rem);
+    font-size: clamp(0.95rem, 5.6vw, 1.6rem);
     cursor: pointer;
     padding: 0;
     border: 0;
@@ -158,16 +158,16 @@ body {
 .tile:active .face { filter: brightness(1.15); }
 .tile.revealed { cursor: default; }
 .tile.revealed .face {
-    background: rgba(227, 242, 253, 0.9);
-    box-shadow: inset 0 0 0 1px rgba(21, 101, 192, 0.12);
+    background: #ffffff;
+    box-shadow: inset 0 0 0 1.5px rgba(21, 101, 192, 0.35);
     text-shadow: none;
 }
 .tile.mine .face { background: linear-gradient(145deg, #78909c, #37474f); color: #fff; }
 .tile.exploded .face { background: linear-gradient(145deg, #ef5350, #b71c1c); }
 .tile.wrong-flag .face { background: linear-gradient(145deg, #ffb74d, #e65100); }
-.num-1 { color: #1565c0; } .num-2 { color: #2e7d32; } .num-3 { color: #c62828; }
-.num-4 { color: #4527a0; } .num-5 { color: #ad1457; } .num-6 { color: #00838f; }
-.num-7 { color: #37474f; } .num-8 { color: #6a1b9a; }
+.num-1 { color: #0d47a1; } .num-2 { color: #1b5e20; } .num-3 { color: #b71c1c; }
+.num-4 { color: #311b92; } .num-5 { color: #880e4f; } .num-6 { color: #006064; }
+.num-7 { color: #212121; } .num-8 { color: #4a148c; }
 .btn-small[aria-pressed="true"] { background: #fb8c00; color: #fff; border-color: #e65100; }
 
 .notice {
